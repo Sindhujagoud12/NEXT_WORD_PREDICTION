@@ -41,7 +41,7 @@ The core of this application is a Deep Learning model built using **TensorFlow/K
 
 1.  **Clone the Repository**
     ```bash
-    git clone https://github.com/yourusername/next-word-prediction.git
+    git clone https://github.com/Sindhujagoud12/NEXT_WORD_PREDICTION.git
     cd next-word-prediction
     ```
 
@@ -96,3 +96,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
